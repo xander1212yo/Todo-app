@@ -83,7 +83,7 @@ const updateList = ()=>{
 </div>
     <div>
     <img src="https://logowik.com/content/uploads/images/888_edit.jpg" class="flower-img"  onClick="editTask(${index})" />
-    <img src="https://image.shutterstock.com/image-vector/delete-icon-clear-remove-erase-260nw-1263179560.jpg" class="flower-img" onClick="deleteTask(${index})" />
+    <img src="https://tse2.mm.bing.net/th/id/OIP.ip38K60T2ivHdcSiBO--jgHaHk?rs=1&pid=ImgDetMain&o=7&rm=3" class="flower-img" onClick="deleteTask(${index})" />
 </div>
 </div>`
         
